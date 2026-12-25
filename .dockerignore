@@ -1,0 +1,7 @@
+target/
+.git/
+.github/
+*.md
+.gitignore
+*.log
+.DS_Store
